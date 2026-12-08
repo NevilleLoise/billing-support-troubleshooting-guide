@@ -1,0 +1,159 @@
+
+# Payment Failure Investigation Scenarios
+
+## Project Purpose
+
+This document demonstrates a structured approach to investigating common payment failures in SaaS billing environments.
+
+Each scenario includes the reported issue, investigation steps, possible root causes, recommended actions, and escalation criteria.
+
+All scenarios are fictional and intended for professional learning and portfolio demonstration.
+
+---
+
+## Scenario 1: Insufficient Funds
+
+**Customer Issue:**
+
+A customer reports that their subscription payment was declined.
+
+**Investigation:**
+- Review the transaction status.
+- Check the decline message returned by the payment processor.
+- Confirm the attempted payment amount and date.
+- Verify whether the transaction was unsuccessful.
+
+**Possible Root Cause:**
+
+Insufficient available funds in the customer's payment account.
+
+**Recommended Resolution:**
+- Politely inform the customer of the reported decline reason.
+- Recommend checking available funds with their bank.
+- Guide the customer through updating their payment method if necessary.
+- Suggest another payment attempt once the issue is resolved.
+
+---
+
+## Scenario 2: Billing Address Mismatch
+
+**Customer Issue:**
+
+The customer attempts to update their payment method, but the transaction continues to fail.
+
+**Investigation:**
+- Review the payment error message.
+- Check whether the billing address verification failed.
+- Confirm whether the billing ZIP or postal code matches the information registered with the card issuer.
+
+**Possible Root Cause:**
+
+A mismatch between the billing address provided during checkout and the information held by the card issuer.
+
+**Recommended Resolution:**
+- Ask the customer to verify their billing details.
+- Guide them through updating the billing address.
+- Recommend entering the information exactly as registered with their bank.
+- Retry the payment where appropriate.
+
+---
+
+## Scenario 3: Pending Payment
+
+**Customer Issue:**
+
+A customer reports that their payment was deducted from their bank account, but their invoice remains unpaid.
+
+**Investigation:**
+- Review the transaction status.
+- Check whether the payment is pending, authorized, or settled.
+- Compare the payment reference and invoice details.
+- Check for duplicate payment attempts.
+
+**Possible Root Cause:**
+
+The payment may still be undergoing processing or reconciliation.
+
+**Recommended Resolution:**
+- Explain the current transaction status.
+- Avoid requesting another payment until the existing transaction is investigated.
+- Escalate to the billing or payment operations team if the status remains unresolved.
+- Follow up with the customer once confirmation is received.
+
+---
+
+## Scenario 4: Duplicate Payment
+
+**Customer Issue:**
+
+A customer reports being charged twice for the same subscription.
+
+**Investigation:**
+- Review both transaction records.
+- Compare transaction dates, amounts, and references.
+- Determine whether both transactions were settled or whether one is a pending authorization.
+- Check the associated invoice records.
+
+**Possible Root Cause:**
+
+Multiple payment attempts or duplicate transaction processing.
+
+**Recommended Resolution:**
+- Confirm the status of both transactions.
+- Explain the findings to the customer.
+- Escalate confirmed duplicate charges to the appropriate billing team.
+- Follow the company's refund policy and approval procedures.
+
+---
+
+## Scenario 5: Unsettled Invoice
+
+**Customer Issue:**
+
+A customer has completed a payment, but their invoice continues to show an outstanding balance.
+
+**Investigation:**
+- Review the invoice status.
+- Locate the associated payment transaction.
+- Confirm whether the payment was successfully settled.
+- Check for payment allocation or synchronization issues.
+
+**Possible Root Cause:**
+
+A delay or discrepancy between payment processing and invoice reconciliation.
+
+**Recommended Resolution:**
+- Verify the payment with the billing system.
+- Escalate any reconciliation discrepancies.
+- Avoid requesting duplicate payment while investigating.
+- Update the customer once the invoice status is confirmed.
+
+---
+
+## Technical Escalation Guidelines
+
+When an issue cannot be resolved through standard troubleshooting, provide the technical team with:
+
+1. A clear description of the issue.
+2. Expected behavior.
+3. Actual behavior.
+4. Transaction and invoice references using fictional or appropriately redacted examples.
+5. Error messages.
+6. Troubleshooting steps already completed.
+7. Reproduction steps, where available.
+
+## Key Takeaways
+
+Effective billing support requires:
+
+- Accurate transaction investigation.
+- Clear communication with customers.
+- Understanding payment statuses.
+- Careful handling of duplicate charges.
+- Structured documentation.
+- Timely escalation.
+- Consistent follow-up.
+
+**Author:** Neville Loise
+
+**Portfolio:** Billing Support & Technical Troubleshooting
